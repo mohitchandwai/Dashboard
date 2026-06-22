@@ -1,0 +1,90 @@
+[
+  {
+    "id": "n1",
+    "tone": "crit",
+    "icon": "alert-triangle",
+    "title": "Critical patient added",
+    "sub": "Sarah Martinez has been flagged as Critical (Risk Score 92). Immediate review recommended.",
+    "shortSub": "Sarah Martinez • Chest pain",
+    "time": "2 min ago",
+    "day": "today",
+    "unread": true
+  },
+  {
+    "id": "n2",
+    "tone": "warn",
+    "icon": "clock",
+    "title": "Patient waiting &gt; 15 min",
+    "sub": "James Chen has been waiting 12 minutes with High fever.",
+    "shortSub": "James Chen • High fever",
+    "time": "3 min ago",
+    "day": "today",
+    "unread": true
+  },
+  {
+    "id": "n3",
+    "tone": "info",
+    "icon": "activity",
+    "title": "ECG results ready",
+    "sub": "ECG results for David Smith are ready for review.",
+    "shortSub": "David Smith",
+    "time": "12 min ago",
+    "day": "today",
+    "unread": true
+  },
+  {
+    "id": "n4",
+    "tone": "info",
+    "icon": "user",
+    "title": "Doctor response received",
+    "sub": "Dr. Amanda Chen responded regarding Sarah Martinez.",
+    "shortSub": "Dr. Amanda Chen",
+    "time": "18 min ago",
+    "day": "today",
+    "unread": true
+  },
+  {
+    "id": "n5",
+    "tone": "warn",
+    "icon": "user-plus",
+    "title": "New high-risk patient registered",
+    "sub": "Robert Wilson registered with Hypertension and chest discomfort.",
+    "shortSub": "Robert Wilson",
+    "time": "41 min ago",
+    "day": "today",
+    "unread": true
+  },
+  {
+    "id": "n6",
+    "tone": "info",
+    "icon": "file-text",
+    "title": "Lab results uploaded",
+    "sub": "New lab results available for Michael O'Brien.",
+    "shortSub": "Michael O'Brien",
+    "time": "Yesterday, 4:20 PM",
+    "day": "yesterday",
+    "unread": false
+  },
+  {
+    "id": "n7",
+    "tone": "info",
+    "icon": "calendar",
+    "title": "Appointment rescheduled",
+    "sub": "Linda Johnson's follow-up moved to 02:15 PM.",
+    "shortSub": "Linda Johnson",
+    "time": "Yesterday, 1:05 PM",
+    "day": "yesterday",
+    "unread": false
+  },
+  {
+    "id": "n8",
+    "tone": "info",
+    "icon": "check-circle",
+    "title": "Backup completed",
+    "sub": "Nightly system backup completed successfully.",
+    "shortSub": "System",
+    "time": "Yesterday, 11:58 PM",
+    "day": "yesterday",
+    "unread": false
+  }
+]

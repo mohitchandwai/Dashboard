@@ -1,0 +1,95 @@
+{
+  "clinicName": "Mother's Care Hospital",
+  "timezone": "(GMT+05:30) India Standard Time",
+  "dateFormat": "May 24, 2026 (MM/DD/YYYY)",
+  "timeFormat": "12 Hour (01:30 PM)",
+  "language": "English (US)",
+  "enableAiRecommendations": false,
+  "autoRefresh": "Every 30 seconds",
+  "soundAlerts": true,
+  "compactView": false,
+  "highContrast": false,
+  "dataRetention": "7 Years",
+  "exportFormat": "PDF",
+  "anonymizeData": true,
+  "profile": {
+    "name": "Dr. Reynolds",
+    "role": "Cardiologist",
+    "badge": "Administrator",
+    "email": "dr.reynolds@motherscarehospital.com",
+    "phone": "+91 98765 43210",
+    "department": "Cardiology Department"
+  },
+  "systemStatus": [
+    {
+      "icon": "cpu",
+      "label": "AI Triage Engine",
+      "online": true
+    },
+    {
+      "icon": "mic",
+      "label": "Voice Analysis Service",
+      "online": true
+    },
+    {
+      "icon": "database",
+      "label": "Data Storage",
+      "online": true
+    },
+    {
+      "icon": "bell",
+      "label": "Notification Service",
+      "online": true
+    },
+    {
+      "icon": "refresh-cw",
+      "label": "Backup System",
+      "online": true
+    }
+  ],
+  "lastSync": "May 24, 2026 10:12 AM",
+  "integrations": [
+    {
+      "icon": "activity",
+      "label": "HIS Integration",
+      "connected": true
+    },
+    {
+      "icon": "activity",
+      "label": "Lab System",
+      "connected": true
+    },
+    {
+      "icon": "file-text",
+      "label": "Radiology System",
+      "connected": true
+    },
+    {
+      "icon": "database",
+      "label": "Pharmacy System",
+      "connected": false
+    }
+  ],
+  "activityLog": [
+    {
+      "title": "AI Recommendations disabled",
+      "who": "Dr. Reynolds",
+      "when": "Jun 22, 2026, 09:38 AM"
+    },
+    {
+      "title": "System settings updated",
+      "who": "Dr. Reynolds",
+      "when": "May 24, 2026 09:45 AM"
+    },
+    {
+      "title": "AI model threshold changed",
+      "who": "Dr. Amanda Chen",
+      "when": "May 24, 2026 08:30 AM"
+    },
+    {
+      "title": "New user added: Dr. Priya Nair",
+      "who": "Dr. Reynolds",
+      "when": "May 24, 2026 07:15 AM"
+    }
+  ]
+}

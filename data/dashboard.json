@@ -1,0 +1,86 @@
+{
+  "overview": {
+    "totalPatients": 128,
+    "totalPatientsDelta": "↑ 18% from yesterday",
+    "highRiskToday": 7,
+    "emergencyWaiting": 2,
+    "aiAccuracyWeek": 94.2,
+    "aiAccuracyDelta": "↑ 2.1% from last week",
+    "avgWaitTime": 18,
+    "avgWaitDelta": "↓ 4 min from yesterday",
+    "avgConsultTime": 12
+  },
+  "riskFactors": [
+    { "name": "Hypertension", "pct": 32 },
+    { "name": "Diabetes", "pct": 28 },
+    { "name": "Smoking", "pct": 18 },
+    { "name": "Obesity", "pct": 15 },
+    { "name": "Asthma", "pct": 7 }
+  ],
+  "symptomsTags": ["Chest pain", "Dyspnea", "Fever", "Headache", "Nausea", "Fatigue", "Abdominal pain"],
+  "performance": {
+    "labels": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "thisWeek": [58, 72, 75, 80, 76, 93, 88],
+    "lastWeek": [40, 60, 58, 65, 62, 75, 70]
+  },
+  "kpis": {
+    "agreementRate": 92.1, "agreementDelta": "↑ 3.4%",
+    "escalationAccuracy": 93.7, "escalationDelta": "↑ 2.7%",
+    "timeSaved": "24.5 hrs", "timeSavedDelta": "↑ 18%"
+  },
+  "queue": {
+    "avgWaitTime": 18,
+    "aiAccuracy": 94.2,
+    "waitTimeTrend": { "labels": ["9", "10", "11", "12", "1", "2"], "data": [14, 22, 16, 20, 15, 18] },
+    "riskPrediction": 94.2, "riskPredictionDelta": "↑ 2.1% vs last week",
+    "escalationAccuracy": 93.7, "escalationAccuracyDelta": "↑ 1.8% vs last week",
+    "agreementRate": 92.1, "agreementRateDelta": "↑ 3.4% vs last week"
+  },
+  "patientsPage": {
+    "totalPatients": 1284,
+    "newThisWeek": 48,
+    "highRiskPatients": 23,
+    "followupsDue": 56,
+    "avgConsultations": 2.3,
+    "distribution": { "critical": 23, "urgent": 186, "stable": 1075 },
+    "riskTrend": {
+      "labels": ["18", "19", "20", "21", "22", "23", "24"],
+      "critical": [6, 5, 7, 6, 5, 6, 5],
+      "urgent": [14, 12, 16, 15, 13, 17, 15],
+      "stable": [22, 20, 24, 21, 23, 25, 23]
+    },
+    "followups": { "dueToday": 12, "dueThisWeek": 56, "overdue": 8 }
+  },
+  "schedule": {
+    "totalAppointments": 24,
+    "totalDelta": "↑ 14% from yesterday",
+    "booked": 20,
+    "completed": 8,
+    "pending": 12,
+    "noShows": 2,
+    "avgDuration": 18,
+    "avgDurationDelta": "↓ 3 min from yesterday",
+    "daySummary": { "first": "09:00 AM", "last": "04:30 PM", "totalDuration": "7h 30m", "breakTime": "12:30 PM - 01:00 PM" },
+    "upcoming": [
+      { "time": "03:45 PM", "duration": "15 min", "name": "Ava Patel", "mode": "In-Person", "desc": "ECG Review" },
+      { "time": "04:15 PM", "duration": "30 min", "name": "James Wilson", "mode": "Telehealth", "desc": "Consultation" },
+      { "time": "04:45 PM", "duration": "15 min", "name": "Sophia Lee", "mode": "In-Person", "desc": "Follow-up" },
+      { "time": "05:15 PM", "duration": "20 min", "name": "Daniel Kim", "mode": "Telehealth", "desc": "Lab Discussion" }
+    ]
+  },
+  "messages": {
+    "criticalConversations": 2,
+    "unreadMessages": 3,
+    "activeConversations": 8,
+    "avgResponseTime": 4,
+    "avgResponseDelta": "↓ 2 min from yesterday",
+    "messagesSentToday": 27,
+    "messagesSentDelta": "↑ 18% from yesterday"
+  },
+  "reports": {
+    "aiDiagnosticAccuracy": 94.2,
+    "escalationAccuracy": 93.7,
+    "agreementRate": 92.1,
+    "timeSaved": "24.5 hrs"
+  }
+}

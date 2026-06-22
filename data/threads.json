@@ -1,0 +1,185 @@
+[
+  {
+    "id": "t1",
+    "name": "Dr. Amanda Chen",
+    "isGroup": false,
+    "groupIcon": null,
+    "role": "Cardiologist",
+    "onDuty": true,
+    "lastTime": "01:49 AM",
+    "unread": 2,
+    "snippet": "Regarding Sarah Martinez",
+    "badge": "Critical Patient",
+    "patientId": "MC-78452",
+    "pinned": true,
+    "messages": [
+      {
+        "sender": "them",
+        "text": "Hi Dr. Reynolds, I just reviewed Sarah Martinez's AI assessment. Her risk score is 92 (Critical) with 96% AI confidence. She's reporting severe chest pain radiating to the left arm with shortness of breath.\nECG is recommended immediately.",
+        "time": "10:12 AM"
+      },
+      {
+        "sender": "me",
+        "text": "Thanks Dr. Chen. I'm reviewing her ECG now. Please arrange for immediate cardiac enzymes and keep her in the high observation area.",
+        "time": "10:14 AM"
+      },
+      {
+        "sender": "them",
+        "text": "Sure, orders placed. Lab team notified. I'll also inform the ICU team to prepare in case escalation is needed.",
+        "time": "10:15 AM"
+      },
+      {
+        "sender": "me",
+        "text": "Great. Let's keep monitoring. Please update me on any changes.",
+        "time": "10:16 AM"
+      }
+    ]
+  },
+  {
+    "id": "t2",
+    "name": "Dr. Arjun Patel",
+    "isGroup": false,
+    "groupIcon": null,
+    "role": "Internal Medicine",
+    "onDuty": true,
+    "lastTime": "09:48 AM",
+    "unread": 1,
+    "snippet": "ECG review needed",
+    "badge": "",
+    "patientId": "MC-78453",
+    "pinned": false,
+    "messages": [
+      {
+        "sender": "them",
+        "text": "James Chen's fever isn't responding to the first round of antipyretics. Could you take a look at his ECG when you have a moment?",
+        "time": "09:48 AM"
+      }
+    ]
+  },
+  {
+    "id": "t3",
+    "name": "Dr. Priya Nair",
+    "isGroup": false,
+    "groupIcon": null,
+    "role": "Cardiology",
+    "onDuty": false,
+    "lastTime": "09:30 AM",
+    "unread": 0,
+    "snippet": "Medication clarification",
+    "badge": "",
+    "patientId": "MC-78454",
+    "pinned": false,
+    "messages": [
+      {
+        "sender": "them",
+        "text": "Quick question on Emily Thompson's medication list before I finalize the order — can you confirm she isn't on any anticoagulants?",
+        "time": "09:30 AM"
+      }
+    ]
+  },
+  {
+    "id": "t4",
+    "name": "ICU Team",
+    "isGroup": true,
+    "groupIcon": "users",
+    "role": "8 members",
+    "onDuty": true,
+    "lastTime": "09:15 AM",
+    "unread": 1,
+    "snippet": "Patient update discussion",
+    "badge": "",
+    "patientId": null,
+    "pinned": false,
+    "messages": [
+      {
+        "sender": "them",
+        "text": "Bed 4 is now free if Sarah Martinez needs to be moved up for closer monitoring.",
+        "time": "09:15 AM"
+      }
+    ]
+  },
+  {
+    "id": "t5",
+    "name": "Lab Department",
+    "isGroup": true,
+    "groupIcon": "activity",
+    "role": "Lab",
+    "onDuty": true,
+    "lastTime": "08:50 AM",
+    "unread": 0,
+    "snippet": "New lab results available",
+    "badge": "",
+    "patientId": "MC-78455",
+    "pinned": false,
+    "messages": [
+      {
+        "sender": "them",
+        "text": "Michael O'Brien's HbA1c results are in and attached to his chart.",
+        "time": "08:50 AM"
+      }
+    ]
+  },
+  {
+    "id": "t6",
+    "name": "Dr. Daniel Kim",
+    "isGroup": false,
+    "groupIcon": null,
+    "role": "Internal Medicine",
+    "onDuty": false,
+    "lastTime": "08:35 AM",
+    "unread": 0,
+    "snippet": "Follow-up on patient",
+    "badge": "",
+    "patientId": "MC-78456",
+    "pinned": false,
+    "messages": [
+      {
+        "sender": "them",
+        "text": "Linda Johnson's wound is healing well. I've scheduled a check in 5 days.",
+        "time": "08:35 AM"
+      }
+    ]
+  },
+  {
+    "id": "t7",
+    "name": "Radiology Team",
+    "isGroup": true,
+    "groupIcon": "file-text",
+    "role": "Radiology",
+    "onDuty": true,
+    "lastTime": "Yesterday",
+    "unread": 0,
+    "snippet": "CT scan uploaded",
+    "badge": "",
+    "patientId": "MC-78457",
+    "pinned": false,
+    "messages": [
+      {
+        "sender": "them",
+        "text": "Robert Wilson's CT scan has been uploaded to his chart for review.",
+        "time": "Yesterday, 4:10 PM"
+      }
+    ]
+  },
+  {
+    "id": "t8",
+    "name": "Dr. Sophia Lee",
+    "isGroup": false,
+    "groupIcon": null,
+    "role": "Neurology",
+    "onDuty": false,
+    "lastTime": "Yesterday",
+    "unread": 0,
+    "snippet": "Consultation request",
+    "badge": "",
+    "patientId": "MC-78458",
+    "pinned": false,
+    "messages": [
+      {
+        "sender": "them",
+        "text": "Could you weigh in on Emma Wilson's headache pattern? I'd like a cardiology opinion before her next visit.",
+        "time": "Yesterday, 2:40 PM"
+      }
+    ]
+  }
+]

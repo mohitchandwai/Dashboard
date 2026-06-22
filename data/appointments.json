@@ -1,0 +1,10 @@
+[
+  { "id": "a1", "time": "09:00 AM", "duration": "30 min", "patientName": "Maria Garcia", "patientId": "MC-78421", "age": 45, "gender": "F", "mode": "In-Person", "status": "Confirmed", "desc": "Post-op Follow up", "showOnOverview": true },
+  { "id": "a2", "time": "09:30 AM", "duration": "15 min", "patientName": "David Smith", "patientId": "MC-78422", "age": 52, "gender": "M", "mode": "Telehealth", "status": "Confirmed", "desc": "Prescription Refill", "showOnOverview": true },
+  { "id": "a3", "time": "10:00 AM", "duration": "45 min", "patientName": "Sarah Martinez", "patientId": "MC-78452", "age": 67, "gender": "F", "mode": "In-Person", "status": "Critical", "desc": "Chest Pain Evaluation", "showOnOverview": true },
+  { "id": "a4", "time": "11:00 AM", "duration": "60 min", "patientName": "John Doe", "patientId": "MC-78436", "age": 44, "gender": "M", "mode": "In-Person", "status": "Confirmed", "desc": "Annual Physical", "showOnOverview": true },
+  { "id": "a5", "time": "01:00 PM", "duration": "20 min", "patientName": "Emma Wilson", "patientId": "MC-78458", "age": 31, "gender": "F", "mode": "Telehealth", "status": "Confirmed", "desc": "Lab Results Review", "showOnOverview": true },
+  { "id": "a6", "time": "01:30 PM", "duration": "30 min", "patientName": "Robert Brown", "patientId": "MC-78438", "age": 59, "gender": "M", "mode": "Follow-up", "status": "Pending", "desc": "Hypertension Check", "showOnOverview": false },
+  { "id": "a7", "time": "02:15 PM", "duration": "15 min", "patientName": "Linda Johnson", "patientId": "MC-78456", "age": 72, "gender": "F", "mode": "Telehealth", "status": "Pending", "desc": "Medication Review", "showOnOverview": false },
+  { "id": "a8", "time": "03:00 PM", "duration": "30 min", "patientName": "Michael O'Brien", "patientId": "MC-78455", "age": 45, "gender": "M", "mode": "Follow-up", "status": "Scheduled", "desc": "Diabetes Follow-up", "showOnOverview": false }
+]
